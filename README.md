@@ -18,6 +18,8 @@ The existing production deployment is a manual Netlify Drop deploy with no Git c
 ## Current repository contents
 
 - `privacy/index.html`: Be.Tight Privacy Policy source, not yet live on the company domain.
+- `_headers`: strict response headers scoped only to `/privacy/*`; locally simulated, not production-tested.
+- `_redirects`: canonical `/privacy/` route.
 - `README.md`: this preservation and deployment warning.
 
 The public URL `https://thetalentteam.in/privacy/` currently returns HTTP 404. The app must keep its in-app privacy fallback active until the published URL returns HTTP 200.
